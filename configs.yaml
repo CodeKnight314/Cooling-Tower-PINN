@@ -1,0 +1,8 @@
+epochs: 500
+batch_size: 256
+shuffle: True
+step_size: 1000
+gamma: 0.25
+
+layers: [4, 128, 128, 128, 1]
+lr: 0.001
