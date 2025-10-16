@@ -6,7 +6,7 @@ A PyTorch implementation of Physics-Informed Neural Networks for modeling coolin
 
 1. Clone this repository:
 ```bash
-git clone git@github.com:CodeKnight314/Cooling-Tower-PINN.git
+git clone https://github.com/CodeKnight314/Cooling-Tower-PINN.git
 cd Cooling-Tower-PINN
 ```
 
